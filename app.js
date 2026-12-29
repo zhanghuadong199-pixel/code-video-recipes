@@ -3,7 +3,7 @@
   const $ = (id) => document.getElementById(id);
   const all = [...Motion.scenes.values()];
   const root = 'https://github.com/zhanghuadong199-pixel/code-video-recipes';
-  const online = 'https://zhanghuadong199-pixel.github.io/code-video-recipes/';
+  const online = 'https://zhanghuadong199-pixel.github.io/code-video-recipes/lab.html';
   const compare = {
     id: 'compare',
     duration: 6,
@@ -189,10 +189,11 @@
     });
   }
   function rebuild() {
+    $('to-films').href = 'index.html?lang=' + lang;
     const many = scene.id === 'compare';
     document.documentElement.lang = en() ? 'en' : 'zh-CN';
     document.title =
-      loc(scene.title) + ' · Motion Recipes · ' + tr('代码视频风格库', 'Canvas animation recipes');
+      loc(scene.title) + ' · Motion Recipes · ' + tr('代码动画练习', 'Canvas animation recipes');
     document.querySelectorAll('[data-zh]').forEach((x) => {
       x.textContent = x.dataset[lang];
     });
@@ -232,7 +233,7 @@
         b.onclick = () => select(key);
         $('quartet').append(b);
       });
-    $('export-help').href = root + '/blob/main/' + (en() ? 'README.en.md' : 'README.md') + '#mp4';
+    $('export-help').href = root + '/blob/main/docs/' + (en() ? 'lab.en.md' : 'lab.md') + '#mp4';
     $('github-source').href =
       root + (many ? '/tree/main/scenes' : '/blob/main/scenes/' + scene.id + '.js');
     controls();

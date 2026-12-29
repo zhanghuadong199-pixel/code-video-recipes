@@ -3,7 +3,7 @@ const { readFileSync, writeFileSync } = require('node:fs');
 const { join } = require('node:path');
 const root = join(__dirname, '..');
 require('../studio.js');
-const html = readFileSync(join(root, 'index.html'), 'utf8');
+const html = readFileSync(join(root, 'lab.html'), 'utf8');
 const files = [...html.matchAll(/src="(scenes\/[a-z0-9-]+\.js)"/g)].map((m) => m[1]);
 for (const file of files) require(join(root, file));
 const items = [...Motion.scenes.values()].map((scene) => {
@@ -25,7 +25,7 @@ const items = [...Motion.scenes.values()].map((scene) => {
     poster,
     source: 'scenes/' + id + '.js',
     preview: 'assets/' + id + '.webp',
-    url: 'https://zhanghuadong199-pixel.github.io/code-video-recipes/#' + id,
+    url: 'https://zhanghuadong199-pixel.github.io/code-video-recipes/lab.html#' + id,
     control: { min, max, step, value, unit },
     palette,
     zh: localize(0),

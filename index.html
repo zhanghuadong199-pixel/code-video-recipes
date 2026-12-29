@@ -3,205 +3,219 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f7f6ef" />
     <meta name="referrer" content="no-referrer" />
-    <title>Motion Recipes · 代码视频风格库 | Canvas animation examples</title>
+    <meta name="theme-color" content="#101212" />
+    <title>代码视频作品展 · Motion Recipes</title>
     <meta
       name="description"
-      content="可调参数的代码视频案例。Compare four takes on one line, fix foot sliding, and download editable Canvas animations as standalone HTML."
+      content="《高考祛魅》《人生最重要的事是什么》原片选段。两部代码短片、三个连续段落，1080p 60 fps 在线播放。Two animated films made with code."
     />
-    <meta property="og:title" content="Motion Recipes · 代码视频风格库" />
+    <meta property="og:title" content="Motion Recipes · 代码视频作品展" />
+    <meta property="og:type" content="website" />
     <meta
       property="og:description"
-      content="One line, four ways to animate it. Nine editable Canvas scenes. 一句话，四种拍法。"
+      content="剪不断的红线，不断后退的终点线。75.7 秒看两部代码短片。Watch the films at 60 fps."
     />
     <meta
       property="og:image"
-      content="https://zhanghuadong199-pixel.github.io/code-video-recipes/assets/cover.png"
+      content="https://zhanghuadong199-pixel.github.io/code-video-recipes/films/screening.jpg"
     />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="style.css" />
-    <script defer src="studio.js"></script>
-    <script defer src="scenes/runner.js"></script>
-    <script defer src="scenes/paper.js"></script>
-    <script defer src="scenes/ink.js"></script>
-    <script defer src="scenes/seasons.js"></script>
-    <script defer src="scenes/beacon.js"></script>
-    <script defer src="scenes/chalk.js"></script>
-    <script defer src="scenes/notebook.js"></script>
-    <script defer src="scenes/message.js"></script>
-    <script defer src="scenes/ridges.js"></script>
-    <script defer src="download.js"></script>
-    <script defer src="app.js"></script>
+    <link rel="stylesheet" href="cinema.css" />
+    <script defer src="cinema.js"></script>
   </head>
   <body>
-    <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="defs">
+    <svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
       <symbol id="play" viewBox="0 0 24 24">
-        <path d="M6 4l14 8-14 8z" fill="currentColor" stroke-linejoin="round" />
+        <path d="M6 4L20 12 6 20Z" fill="currentColor" />
       </symbol>
       <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4" /></symbol>
-      <symbol id="back" viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7M7 12h14" /></symbol>
-      <symbol id="next" viewBox="0 0 24 24"><path d="M10 5l7 7-7 7M17 12H3" /></symbol>
-      <symbol id="share" viewBox="0 0 24 24">
+      <symbol id="volume" viewBox="0 0 24 24">
+        <path d="M3 9H7L13 4V20L7 15H3Z M16 9Q19 12 16 15 M19 6Q25 12 19 18" />
+      </symbol>
+      <symbol id="mute" viewBox="0 0 24 24">
+        <path d="M3 9H7L13 4V20L7 15H3Z M17 9L23 15 M23 9L17 15" />
+      </symbol>
+      <symbol id="screen" viewBox="0 0 24 24">
+        <path d="M3 9V4H9 M15 4H21V9 M21 15V20H15 M9 20H3V15" />
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19L19 5 M6 5H19V18" /></symbol>
+      <symbol id="link" viewBox="0 0 24 24">
         <path
           d="M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-4 4a4 4 0 1 0 6 6l2-2"
         />
       </symbol>
-      <symbol id="expand" viewBox="0 0 24 24">
-        <path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5" />
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" /></symbol>
+      <symbol id="restart" viewBox="0 0 24 24"><path d="M3 5V11H9 M3 11A9 9 0 1 1 6 18" /></symbol>
+      <symbol id="next" viewBox="0 0 24 24">
+        <path d="M5 5L15 12 5 19Z" fill="currentColor" />
+        <path d="M19 5V19" stroke-width="2.4" />
       </symbol>
-      <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" /></symbol>
-      <symbol id="code" viewBox="0 0 24 24">
-        <path d="m7 6-6 6 6 6m10-12 6 6-6 6m-4-14-2 16" />
-      </symbol>
-      <symbol id="image" viewBox="0 0 24 24">
-        <rect x="3" y="5" width="18" height="14" rx="2" />
-        <circle cx="12" cy="12" r="4" />
-        <path d="M7 5l1-2h8l1 2" />
-      </symbol>
-      <symbol id="quad" viewBox="0 0 24 24">
-        <rect x="3" y="3" width="18" height="18" rx="2" />
-        <path d="M12 3v18M3 12h18" />
-      </symbol>
-      <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" /></symbol>
-      <symbol id="exit" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
     </svg>
-    <a href="#collection" class="skip" data-zh="跳到案例索引" data-en="Skip to gallery"
-      >跳到案例索引</a
-    >
+    <a class="skip" href="#film" data-en="Skip to player">跳到播放器</a>
     <header class="wrap mast">
-      <a class="brand" href="#runner" id="brand"
-        ><img src="assets/mark.svg" width="40" height="40" alt="" />Motion Recipes</a
-      >
-      <span class="tagline" data-zh="代码视频风格库" data-en="Canvas animation studies"></span>
-      <nav>
-        <a href="#collection" data-zh="全部案例" data-en="Gallery" id="to-list"></a>
-        <a href="#compare" id="quad-link"
-          ><svg><use href="#quad" /></svg><span data-zh="四屏对照" data-en="Compare"></span
-        ></a>
-        <button type="button" id="language">EN</button>
+      <a class="brand" href="./" aria-label="Motion Recipes">
+        <svg viewBox="0 0 42 38" aria-hidden="true">
+          <path d="M1 7 8 3 8 31 1 35Z" fill="#f6bb5c" />
+          <path d="M12 4 19 1 19 29 12 32Z" fill="#ef6243" />
+          <path d="M23 3 41 17 23 31Z" fill="#f3f2eb" />
+        </svg>
+        <span>Motion Recipes</span>
+      </a>
+      <nav aria-label="导航">
+        <a class="active" href="#film" data-en="Films">作品展</a>
+        <a href="lab.html?lang=zh" class="lab" data-en="Code lab">代码练习</a>
+        <button id="lang" type="button" lang="en" aria-label="English">EN</button>
         <a
-          class="repo"
+          class="git"
           href="https://github.com/zhanghuadong199-pixel/code-video-recipes"
           target="_blank"
           rel="noopener"
-          >GitHub <svg><use href="#exit" /></svg
+          >GitHub<svg><use href="#arrow" /></svg
         ></a>
       </nav>
     </header>
     <main class="wrap">
-      <noscript>请打开 JavaScript 播放镜头。Enable JavaScript to play the scenes.</noscript>
-      <section id="workbench" aria-labelledby="scene-name">
-        <div class="player" id="player">
-          <canvas
-            id="screen"
-            width="1440"
-            height="810"
-            role="img"
-            aria-label="Canvas preview"
-          ></canvas>
-          <div class="transport">
-            <button id="toggle" class="icon" type="button">
-              <svg><use href="#play" /></svg>
+      <div class="headline">
+        <h1 data-en="Films made with code">代码视频作品展</h1>
+        <span class="edition"
+          ><i></i><b>60 FPS</b><span data-en="Original film excerpts">成片原速选段</span></span
+        >
+      </div>
+      <div class="theater">
+        <section id="film" aria-label="原片选段播放器">
+          <div class="picture">
+            <video
+              id="movie"
+              muted
+              playsinline
+              loop
+              preload="metadata"
+              poster="films/open.webp"
+              controls
+              aria-label="《高考祛魅》和《人生最重要的事是什么》连续选段"
+            >
+              <track
+                id="captions"
+                kind="subtitles"
+                src="films/english.vtt"
+                srclang="en"
+                label="English"
+              />
+            </video>
+            <button type="button" id="start" hidden>
+              <svg><use href="#play" /></svg><span data-en="Play films">播放原片</span>
             </button>
-            <input type="range" id="timeline" min="0" max="6" value="0" step="0.01" />
-            <span class="clock" id="clock"></span>
-            <select id="speed">
-              <option value="0.25">¼×</option>
-              <option value="0.5">½×</option>
-              <option value="1" selected>1×</option>
-              <option value="1.5">1.5×</option>
-            </select>
-            <button type="button" class="icon" id="snap">
-              <svg><use href="#image" /></svg>
-            </button>
-            <button type="button" class="icon" id="full">
-              <svg><use href="#expand" /></svg>
-            </button>
+            <span id="buffer" hidden data-en="Loading video…">正在载入原片…</span>
           </div>
-        </div>
-        <div class="editor">
-          <div class="kicker">
-            <span id="index"></span><span class="rule"></span><span id="style-name"></span>
-            <div class="arrows">
-              <button class="icon" type="button" id="prev">
-                <svg><use href="#back" /></svg>
+          <div class="controls">
+            <div class="seek">
+              <input
+                id="seek"
+                type="range"
+                min="0"
+                max="4541"
+                step="1"
+                value="0"
+                aria-label="播放位置"
+              />
+              <span class="tick a"></span><span class="tick b"></span>
+            </div>
+            <div class="buttons">
+              <button id="toggle" type="button">
+                <svg><use href="#play" /></svg>
               </button>
-              <button class="icon" type="button" id="forward">
+              <button id="next-clip" type="button">
                 <svg><use href="#next" /></svg>
               </button>
+              <span class="clock"><b id="elapsed">00:00</b> <span>/ 01:16</span></span>
+              <button id="sound" type="button">
+                <svg><use href="#mute" /></svg><span>打开原声</span>
+              </button>
+              <select id="resolution" aria-label="清晰度">
+                <option value="1080">1080p60</option>
+                <option value="720">720p60</option>
+              </select>
+              <button id="subtitles" type="button" aria-pressed="false">CC</button>
+              <button id="expand" type="button">
+                <svg><use href="#screen" /></svg>
+              </button>
             </div>
           </div>
-          <h1 id="scene-name" tabindex="-1"></h1>
-          <p id="question"></p>
-          <p id="note"></p>
-          <div id="quartet" hidden></div>
-          <div class="params">
-            <div class="param-label">
-              <label for="param" id="param-name"></label><output for="param" id="readout"></output>
-              <button type="button" id="reset" data-zh="还原" data-en="Reset"></button>
-            </div>
-            <div class="param-row">
-              <input id="param" type="range" />
-              <label id="tint"
-                ><input type="color" id="accent" value="#ff462d" /><span id="hex"></span
-              ></label>
-            </div>
+          <div id="problem" hidden role="alert">
+            <span
+              data-en="The video could not load. Check your connection or open the MP4 directly."
+              >视频暂时无法载入，可以直接打开 MP4。</span
+            >
+            <a
+              href="https://github.com/zhanghuadong199-pixel/code-video-recipes/releases/download/v1.1.0/showreel-1080p60.mp4"
+              data-en="Open the reel"
+              >打开选段</a
+            >
           </div>
-          <div class="actions">
-            <button id="download" type="button" class="primary">
-              <svg><use href="#save" /></svg
-              ><span data-zh="下载单页 HTML" data-en="Save HTML"></span>
+          <noscript><a href="films/showreel-1080p60.mp4">直接播放原片 · Play the reel</a></noscript>
+        </section>
+        <aside aria-labelledby="program">
+          <div class="list-head">
+            <h2 id="program" data-en="Chapters">选段目录</h2>
+            <span>01 – 03</span>
+          </div>
+          <div class="playlist" id="playlist"></div>
+          <div class="rail-links">
+            <button id="replay" type="button">
+              <svg><use href="#restart" /></svg><span data-en="Replay chapter">重播这段</span>
             </button>
-            <button id="source" type="button" class="secondary">
-              <svg><use href="#code" /></svg><span data-zh="看源码" data-en="Code"></span>
-            </button>
-            <button id="link" class="icon" type="button">
-              <svg><use href="#share" /></svg>
+            <button id="share" type="button">
+              <svg><use href="#link" /></svg><span data-en="Share this frame">分享这一帧</span>
             </button>
           </div>
+        </aside>
+      </div>
+      <section class="notes" aria-labelledby="current">
+        <div>
+          <div class="eyebrow" id="source">高考祛魅 · 油墨小人 v2</div>
+          <h2 id="current">一根剪不断的红线</h2>
         </div>
-      </section>
-      <section id="collection" aria-labelledby="heading">
-        <div class="collection-bar">
-          <h2 id="heading" data-zh="镜头索引" data-en="Scene index"></h2>
-          <div id="filters" role="group"></div>
-        </div>
-        <div id="list"></div>
-      </section>
-      <footer>
-        <span
-          >Motion Recipes <span class="dot">•</span> Canvas 2D <span class="dot">•</span> MIT</span
-        >
-        <a id="export-help" target="_blank" rel="noopener"
-          ><span data-zh="如何导出 MP4" data-en="Export an MP4"></span
-          ><svg><use href="#exit" /></svg
+        <p id="caption"></p>
+        <a class="original" id="original" href="films/showreel-1080p60.mp4"
+          ><svg><use href="#down" /></svg><span></span
         ></a>
-        <a href="#runner" id="top" data-zh="回到顶部 ↑" data-en="Back to top ↑"></a>
-      </footer>
+      </section>
+      <section id="jump" aria-labelledby="moments">
+        <div class="section-head">
+          <h2 id="moments" data-en="Watch the cut">回看关键动作</h2>
+          <span data-en="Select a frame to play from that moment.">点画面，从这一秒接着看</span>
+        </div>
+        <div id="stills"></div>
+      </section>
+      <div class="extras">
+        <div>
+          <p class="eyebrow" data-en="Separate from the films">独立练习</p>
+          <h2 data-en="Try the drawing code">动手改一段动画</h2>
+          <p
+            data-en="Nine small Canvas studies. The production footage above comes from the finished films."
+          >
+            另有 9 个可改参数的 Canvas 小练习，和上面的成片分开收录。
+          </p>
+        </div>
+        <a class="lab launch" href="lab.html?lang=zh"
+          ><span data-en="Open the code lab">打开代码练习</span><svg><use href="#arrow" /></svg
+        ></a>
+      </div>
     </main>
-    <dialog id="code-box" aria-labelledby="code-heading">
-      <div class="modal-bar">
-        <h2 id="code-heading"></h2>
-        <button id="close-code" type="button" class="icon">
-          <svg><use href="#close" /></svg>
-        </button>
-      </div>
-      <p id="hint"></p>
-      <pre tabindex="0"><code id="sample"></code></pre>
-      <div class="modal-bar">
-        <button
-          type="button"
-          id="copy"
-          class="primary"
-          data-zh="复制完整 HTML"
-          data-en="Copy full HTML"
-        ></button>
-        <a id="github-source" target="_blank" rel="noopener"
-          >GitHub <svg><use href="#exit" /></svg
-        ></a>
-      </div>
-    </dialog>
-    <p role="status" id="status"></p>
+    <footer class="wrap">
+      <span
+        data-en="Film excerpts, sound and stills are for viewing. Only the code and exercises are MIT licensed."
+        >原片选段、声音与剧照仅供观赏。MIT 许可适用于代码与独立练习。</span
+      >
+      <a
+        href="https://github.com/zhanghuadong199-pixel/code-video-recipes/releases/tag/v1.1.0"
+        target="_blank"
+        rel="noopener"
+        ><span data-en="Full-resolution clips">查看原尺寸选段</span><svg><use href="#arrow" /></svg
+      ></a>
+    </footer>
+    <div role="status" id="toast"></div>
   </body>
 </html>

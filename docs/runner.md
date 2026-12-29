@@ -1,6 +1,6 @@
 # 让支撑脚和路面一起走
 
-[看动作](https://zhanghuadong199-pixel.github.io/code-video-recipes/#runner?lang=zh) · [绘制代码](../scenes/runner.js) · [动作测试](../tests/recipes.test.cjs) · [English](#english)
+[看动作](https://zhanghuadong199-pixel.github.io/code-video-recipes/lab.html#runner?lang=zh) · [绘制代码](../scenes/runner.js) · [动作测试](../tests/recipes.test.cjs) · [English](#english)
 
 把播放速度调到 ¼×，选一条刚好到鞋底的短线。脚跟刚碰到地面时开始看，等脚掌压平，再等后跟抬起来。支撑点要跟那条线一起向画面左边走。双脚腾空时，脚可以越过它。
 
@@ -33,7 +33,7 @@ const ankleY = -pivot * Math.sin(a) - 7 * Math.cos(a);
 
 ## English
 
-[Play at full lock](https://zhanghuadong199-pixel.github.io/code-video-recipes/#runner?lang=en&v=100) and follow a single road stripe at ¼× speed. A shoe on the ground should travel with the stripe. A shoe in flight can pass it.
+[Play at full lock](https://zhanghuadong199-pixel.github.io/code-video-recipes/lab.html#runner?lang=en&v=100) and follow a single road stripe at ¼× speed. A shoe on the ground should travel with the stripe. A shoe in flight can pass it.
 
 For one stance phase, the body moves forward by `354 * q`. The foot's neutral x-position relative to the body is `41 - 354 * q`. Add them before applying the same scale and camera translation as the road. The first code block above shows this cancellation.
 

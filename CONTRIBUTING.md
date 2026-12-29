@@ -3,7 +3,7 @@
 想拍第五种“留灯”？先想一个具体问题。比如，让门缝里的一条光替谁说一句话？
 
 1. 在 `scenes/` 新建一个小写文件。用下方例子起步，文件名和 `id` 相同。
-2. 在 `index.html` 的场景脚本列表里引入它。直接双击打开网页，拖到镜头中间，然后退回第一帧。
+2. 在 `lab.html` 的场景脚本列表里引入它。直接双击打开网页，拖到镜头中间，然后退回第一帧。
 3. 写出中英文标题、问题、观察提示、画面描述。给滑杆一个能看出区别的参数。用 `group` 选择动作 `motion`、转场 `cut` 或留灯练习 `light`。四屏选片单单独放在 `studio.js` 的 `quartet` 里。
 4. 运行下方检查。更新封面、案例数和文档里与新镜头有关的部分。提交说明里附一张关键帧，写出看哪一秒。只提交能以 MIT 分享的代码和图像。
 
@@ -44,7 +44,7 @@ npm run bundle
 
 ### English
 
-Start with a concrete question and a single visual action. Put the example above in `scenes/door.js`, register that script in `index.html` and update the gallery documentation. The drawing uses a 960 × 540 view box. Its time argument is in seconds. Use a fixed seed with `p.random(seed)` and redraw each frame from time. Keep local helpers inside `draw` or `pose` so the single-page export can serialize them.
+Start with a concrete question and a single visual action. Put the example above in `scenes/door.js`, register that script in `lab.html` and update the gallery documentation. The drawing uses a 960 × 540 view box. Its time argument is in seconds. Use a fixed seed with `p.random(seed)` and redraw each frame from time. Keep local helpers inside `draw` or `pose` so the single-page export can serialize them.
 
 Use the checks above. A system installation of Chrome or Edge is enough for the browser tools. Rebuilding GIFs with `npm run previews -- --motion` also needs FFmpeg. The small runner GIF omits grain to keep it light.
 

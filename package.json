@@ -1,8 +1,8 @@
 {
   "name": "code-video-recipes",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "A bilingual, offline-first collection of editable Canvas animation studies.",
+  "description": "Two animated films at 60 fps and nine editable Canvas studies.",
   "license": "MIT",
   "scripts": {
     "test": "node --test tests/*.test.cjs && node tools/catalog.cjs --check",

@@ -7,7 +7,7 @@ const files = readdirSync(join(__dirname, '../scenes')).filter((f) => f.endsWith
 for (const file of files) require('../scenes/' + file);
 
 test('each sketch has an entry in the gallery and two sets of labels', () => {
-  const html = readFileSync(join(__dirname, '../index.html'), 'utf8');
+  const html = readFileSync(join(__dirname, '../lab.html'), 'utf8');
   assert.equal(Motion.scenes.size, files.length);
   for (const [id, s] of Motion.scenes) {
     assert.ok(files.includes(id + '.js'));

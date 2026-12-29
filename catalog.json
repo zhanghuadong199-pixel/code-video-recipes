@@ -19,7 +19,7 @@
       "poster": 2.63,
       "source": "scenes/runner.js",
       "preview": "assets/runner.webp",
-      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/#runner",
+      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/lab.html#runner",
       "control": {
         "min": 0,
         "max": 100,
@@ -57,7 +57,7 @@
       "poster": 4.85,
       "source": "scenes/paper.js",
       "preview": "assets/paper.webp",
-      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/#paper",
+      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/lab.html#paper",
       "control": {
         "min": 2.4,
         "max": 4.8,
@@ -95,7 +95,7 @@
       "poster": 3.64,
       "source": "scenes/ink.js",
       "preview": "assets/ink.webp",
-      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/#ink",
+      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/lab.html#ink",
       "control": {
         "min": 2.4,
         "max": 4.8,
@@ -133,7 +133,7 @@
       "poster": 2.94,
       "source": "scenes/seasons.js",
       "preview": "assets/seasons.webp",
-      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/#seasons",
+      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/lab.html#seasons",
       "control": {
         "min": 0.5,
         "max": 3.6,
@@ -171,7 +171,7 @@
       "poster": 5.62,
       "source": "scenes/beacon.js",
       "preview": "assets/beacon.webp",
-      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/#beacon",
+      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/lab.html#beacon",
       "control": {
         "min": 0,
         "max": 220,
@@ -209,7 +209,7 @@
       "poster": 4.64,
       "source": "scenes/chalk.js",
       "preview": "assets/chalk.webp",
-      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/#chalk",
+      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/lab.html#chalk",
       "control": {
         "min": 2.4,
         "max": 4.8,
@@ -247,7 +247,7 @@
       "poster": 3.72,
       "source": "scenes/notebook.js",
       "preview": "assets/notebook.webp",
-      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/#notebook",
+      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/lab.html#notebook",
       "control": {
         "min": 1,
         "max": 9,
@@ -285,7 +285,7 @@
       "poster": 5.27,
       "source": "scenes/message.js",
       "preview": "assets/message.webp",
-      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/#message",
+      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/lab.html#message",
       "control": {
         "min": 2.4,
         "max": 4.8,
@@ -323,7 +323,7 @@
       "poster": 5.4,
       "source": "scenes/ridges.js",
       "preview": "assets/ridges.webp",
-      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/#ridges",
+      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/lab.html#ridges",
       "control": {
         "min": 0,
         "max": 150,

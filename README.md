@@ -1,78 +1,39 @@
-# Motion Recipes · 代码视频风格库
+# Motion Recipes · 代码视频作品展
 
-**“夜深了，还有人给我留着灯。”这句话，你会怎么拍？**
+**[▶ 播放原片选段 · 1080p60 · 01:16](https://zhanghuadong199-pixel.github.io/code-video-recipes/?lang=zh)**　[下载 4K / 1080p 单段](https://github.com/zhanghuadong199-pixel/code-video-recipes/releases/tag/v1.1.0)　[代码练习](docs/lab.md)　[English](README.en.md)
 
-[四屏一起看](https://zhanghuadong199-pixel.github.io/code-video-recipes/#compare?lang=zh) · [打开 9 个镜头](https://zhanghuadong199-pixel.github.io/code-video-recipes/#runner?lang=zh) · [下载离线单页包](https://github.com/zhanghuadong199-pixel/code-video-recipes/releases/latest/download/motion-recipes-html.zip) · [English](README.en.md)
+[![《高考祛魅》油墨小人。剪刀没有剪断那根红线，镜头沿着它穿过人群。点击播放带声音的作品选段。](films/red-thread.webp)](https://zhanghuadong199-pixel.github.io/code-video-recipes/?lang=zh#thread)
 
-[![黑猫拉灯、粉笔画出灯绳、纸屋亮窗、聊天框外亮起一盏灯。点开可同时拖动四个镜头。](assets/compare.gif)](https://zhanghuadong199-pixel.github.io/code-video-recipes/#compare?lang=zh)
+**《高考祛魅》**　父母一人捏住一头，剪刀落下来，红线没断。镜头跟着这条线冲进人群。场景里排了 2,600 个角色实例，镜头最后找到了那个穿红衣服的孩子。
 
-左上，猫伸爪拉了下灯绳。右上，回家的路绕成屋顶，垂下一盏灯。左下，一本书里立起一座小镇，只有中间的窗户亮了。右下，你发出“快到了”，回信从对岸的窗户里来。
+[![《人生最重要的事是什么》里面的“等”字收拢，变成“以后”。点击从这部影片开始看。](films/later-today.webp)](https://zhanghuadong199-pixel.github.io/code-video-recipes/?lang=zh#time)
 
-四盏灯都从 **3.6 秒** 开始亮。[停在亮灯前一帧](https://zhanghuadong199-pixel.github.io/code-video-recipes/#compare?lang=zh&t=3.57)，拖动“亮灯时刻”，看哪种拍法能多等一秒。
+**《人生最重要的事是什么》**　想做的事有一万种，回答里总有一个“等”。等忙完这阵吧，等有时间了。可八小时的工作缩成了一分钟，为什么还是五点下班？
 
-**9 editable Canvas 2D scenes.** Scrub, change one parameter, save a self-contained HTML file or render an MP4. [Try the English gallery](https://zhanghuadong199-pixel.github.io/code-video-recipes/#compare?lang=en).
+## 直接看一段
 
-## 先拿走一个镜头
+两部用代码制作的短片，三个连续选段。点片名从对应位置开始播放。播放器默认静音，点扬声器可以听到成片原声。
 
-1. 点开任一画面。拖时间轴会暂停。按空格播放，焦点在页面上时用 ← → 前后挪 1/30 秒。
-2. 改滑杆或颜色。点相机保存 1920 × 1080 PNG，点链接图标分享当前参数和这一帧。
-3. 点 **下载单页 HTML**。双击就能离线播放，绘图函数和当前参数都在文件里。用编辑器搜索 `const settings`，改完刷新即可。
+| 连播位置 | 片名与选段 | 看哪一下 | 原尺寸下载 |
+| --- | --- | --- | --- |
+| 00:00 | [高考祛魅 · 一根剪不断的红线](https://zhanghuadong199-pixel.github.io/code-video-recipes/?lang=zh#thread) | 从一家三口到人海，靠红线引导视线 | [1080p60](https://github.com/zhanghuadong199-pixel/code-video-recipes/releases/download/v1.1.0/thread-1080p60.mp4) |
+| 00:12 | [人生最重要的事是什么 · 省下的 479 分钟](https://zhanghuadong199-pixel.github.io/code-video-recipes/?lang=zh#time) | 字聚成粒子，任务从两侧漫进来，下班时间依然没变 | [4K60](https://github.com/zhanghuadong199-pixel/code-video-recipes/releases/download/v1.1.0/time-2160p60.mp4) |
+| 00:52 | [高考祛魅 · 跑不完的终点线](https://zhanghuadong199-pixel.github.io/code-video-recipes/?lang=zh#finish) | 冲线之后又有新终点，最后镜头绕到 660 的背面 | [1080p60](https://github.com/zhanghuadong199-pixel/code-video-recipes/releases/download/v1.1.0/finish-1080p60.mp4) |
 
-网页使用原生 JavaScript 和 Canvas 2D。预览无须安装、注册或提供 API 密钥。画面由代码绘制，案例均为无声镜头。
+[下载整条连播 MP4](https://github.com/zhanghuadong199-pixel/code-video-recipes/releases/download/v1.1.0/showreel-1080p60.mp4) · [用 720p60 观看](https://zhanghuadong199-pixel.github.io/code-video-recipes/?lang=zh&quality=720) · [English subtitles](https://zhanghuadong199-pixel.github.io/code-video-recipes/?lang=en)
 
-## 按镜头找代码
+## 这几秒是怎么拍的
 
-做选片页或给编程助手选镜头时，可以直接读 [catalog.json](catalog.json)。里面有双语说明、时间、调节范围、预览图和源码路径。
+- **[红线接住镜头](https://zhanghuadong199-pixel.github.io/code-video-recipes/?lang=zh#f210)**　油墨版用 Three.js 排出人物和道具。剪刀碰上红线，镜头切远，人群在两边让出通道。暂停用方向键逐帧看，孩子和红线怎样重新占据画面中央。
+- **[把一句话里的同一个字留下](https://zhanghuadong199-pixel.github.io/code-video-recipes/?lang=zh#f1050)**　先把几行回答里的“等”排在同一列，再让旁边的字退去。Python 绘图和 GPU 粒子接力，许多小字组成一个大字。
+- **[数字也能挡住视线](https://zhanghuadong199-pixel.github.io/code-video-recipes/?lang=zh#f4185)**　660 旁边，长椅空了一半。镜头转过一个零，才看清另一边也坐着人。
 
-| 动作与节奏 | 转场与留白 | 讲故事的物件 |
-| --- | --- | --- |
-| [![月夜跑者](assets/runner.webp)](https://zhanghuadong199-pixel.github.io/code-video-recipes/#runner?lang=zh) **追风的人** · [源码](scenes/runner.js)<br>跑步时，鞋底怎么抓住地面？ | [![自行车与两季](assets/seasons.webp)](https://zhanghuadong199-pixel.github.io/code-video-recipes/#seasons?lang=zh) **夏天骑走了** · [源码](scenes/seasons.js)<br>树干过去，少了哪辆车？ | [![纸屋开灯](assets/paper.webp)](https://zhanghuadong199-pixel.github.io/code-video-recipes/#paper?lang=zh) **书页上的小镇** · [源码](scenes/paper.js)<br>怎样让你一眼找到家？ |
-| [![黑猫拉灯](assets/ink.webp)](https://zhanghuadong199-pixel.github.io/code-video-recipes/#ink?lang=zh) **猫替你开了灯** · [源码](scenes/ink.js)<br>猫爪和拉绳怎么接上？ | [![相隔三年的两行字](assets/notebook.webp)](https://zhanghuadong199-pixel.github.io/code-video-recipes/#notebook?lang=zh) **明天的明天** · [源码](scenes/notebook.js)<br>同一句话，隔几年再读呢？ | [![窗外的回答](assets/message.webp)](https://zhanghuadong199-pixel.github.io/code-video-recipes/#message?lang=zh) **最后一条消息** · [源码](scenes/message.js)<br>能让一扇窗代替回复吗？ |
-| [![粒子钟变灯塔](assets/beacon.webp)](https://zhanghuadong199-pixel.github.io/code-video-recipes/#beacon?lang=zh) **六十个刻度** · [源码](scenes/beacon.js)<br>钟上的每一粒光去了哪里？ | [![横线变成群山](assets/ridges.webp)](https://zhanghuadong199-pixel.github.io/code-video-recipes/#ridges?lang=zh) **从横线到山海** · [源码](scenes/ridges.js)<br>纸上的线怎么有了远近？ | [![一条线从地面到吊灯](assets/chalk.webp)](https://zhanghuadong199-pixel.github.io/code-video-recipes/#chalk?lang=zh) **一根线走回家** · [源码](scenes/chalk.js)<br>一条路怎么接到一盏灯？ |
+## 开源部分
 
-## 试一次滑步对照
+播放器源码在 [index.html](index.html)、[cinema.js](cinema.js) 和 [cinema.css](cinema.css)。三个章节共用一条 60 fps 视频，进度条按帧定位。页面不依赖实时绘制的动画来播放影片。[片段时码与本地运行](docs/films.md)
 
-[![跑者跨过灯柱和路面的标线](assets/runner.gif)](https://zhanghuadong199-pixel.github.io/code-video-recipes/#runner?lang=zh&v=100)
+另有 [9 个可改参数的 Canvas 练习](https://zhanghuadong199-pixel.github.io/code-video-recipes/lab.html?lang=zh)，包括脚底锁定、前景遮挡和粒子形变。这些练习单独编写，便于拿走一段代码试手。原片的完整制作工程没有包含在仓库中。
 
-[把脚底锁定降到 0%](https://zhanghuadong199-pixel.github.io/code-video-recipes/#runner?lang=zh&v=0)，再[恢复到 100%](https://zhanghuadong199-pixel.github.io/code-video-recipes/#runner?lang=zh&v=100)。盯着落地那只鞋旁边的短线看。
+[直接下载练习包](https://github.com/zhanghuadong199-pixel/code-video-recipes/releases/download/v1.0.0/motion-recipes-html.zip) · [练习索引](catalog.json) · [导出 MP4](docs/lab.md#mp4) · [添加一个镜头](CONTRIBUTING.md)
 
-身体一个周期向前走 354 个单位。脚支撑地面时，在身体坐标里按相同距离往后走。鞋跟落地与前掌蹬离各有旋转支点。镜头跟拍时，再把相同的相机位移从路面和人物身上扣掉。[看分解与测试方法](docs/runner.md)。
-
-## 在自己的网页里画一帧
-
-把下面的 HTML 存在项目根目录，和 `studio.js` 放在一起。只需要公共绘图函数和你选的那一个镜头。
-
-```html
-<canvas id="shot" width="1280" height="720" style="width:100%"></canvas>
-<script src="studio.js"></script>
-<script src="scenes/runner.js"></script>
-<script>
-  const canvas = document.getElementById('shot');
-  Motion.render(canvas, 'runner', 2.63, { value: 100, accent: '#ff462d' });
-</script>
-```
-
-换成其他镜头时，同时改脚本文件名和第二个参数。第三个参数是秒数。`value` 的含义、范围和步长在每个文件开头的 `control` 中。四屏模式 `compare` 要先加载 `ink`、`chalk`、`paper`、`message`。
-
-## MP4
-
-导出视频用 Node.js 22+、Chrome 或 Edge，以及带 libx264 的 FFmpeg。只导一张图可以不装 FFmpeg。没有系统浏览器时，用环境变量 `CHROME_PATH` 指向 Chromium 可执行文件。
-
-```sh
-git clone https://github.com/zhanghuadong199-pixel/code-video-recipes.git
-cd code-video-recipes
-npm ci
-npm run render -- runner --fps 60
-npm run render -- compare --fps 30 --value 3.6
-npm run render -- paper --still 4.4 --color 24cfe1 --width 1280
-```
-
-输出在 `out/`。默认 1920 × 1080、30 fps，无音轨。用 `--name take-2` 保留另一版，已有文件不会被覆盖。`--width` 取 320 至 3840 间的 32 的倍数，`--fps` 取 1 至 60 的整数。文字用系统字体，跨设备字形可能不同。
-
-## 一起加一个镜头
-
-欢迎提交另一种“留灯”的拍法，或者带着你遇到的动作问题来[提一个 Issue](https://github.com/zhanghuadong199-pixel/code-video-recipes/issues)。写清楚在哪一秒、你想让人看到什么，附上可复现的参数就好。
-
-[添加案例与本机测试](CONTRIBUTING.md) · [MIT 许可](LICENSE)
-
-仓库只含可分享的代码练习、说明和练习生成的预览。故事、界面和对话是为演示重写的。页面不包含分析脚本，不会上传你修改的内容。复制链接时，所选参数和时间点会写进链接。
+**使用范围**　[MIT 许可](LICENSE)适用于代码与独立练习。影片、声音、字幕、剧照及动态预览仅供观赏，详见[影片说明](films/NOTICE.md)。

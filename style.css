@@ -690,6 +690,12 @@ pre {
   }
 }
 @media (max-width: 630px) {
+  .mast .repo {
+    display: none;
+  }
+  #to-films {
+    white-space: nowrap;
+  }
   .wrap {
     width: 92%;
   }

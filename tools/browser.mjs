@@ -4,7 +4,7 @@ import { dirname, join } from 'node:path';
 import { readdirSync } from 'node:fs';
 
 export const root = dirname(dirname(fileURLToPath(import.meta.url)));
-export const site = pathToFileURL(join(root, 'index.html')).href;
+export const site = pathToFileURL(join(root, 'lab.html')).href;
 export const ids = readdirSync(join(root, 'scenes'))
   .filter((f) => f.endsWith('.js'))
   .map((f) => f.slice(0, -3));
