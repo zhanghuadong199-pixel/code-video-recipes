@@ -1,0 +1,17 @@
+node_modules/
+out/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.srt
+*.log
+*.zip
+.env*
+*.pem
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+coverage/
+test-results/

@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "timeUnit": "seconds",
+  "viewBox": [
+    960,
+    540
+  ],
+  "compare": [
+    "ink",
+    "chalk",
+    "paper",
+    "message"
+  ],
+  "items": [
+    {
+      "id": "runner",
+      "group": "motion",
+      "duration": 5,
+      "poster": 2.63,
+      "source": "scenes/runner.js",
+      "preview": "assets/runner.webp",
+      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/#runner",
+      "control": {
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "value": 100,
+        "unit": "%"
+      },
+      "palette": [
+        "#ff462d",
+        "#0b1e33",
+        "#327b87",
+        "#ffdf9c"
+      ],
+      "zh": {
+        "title": "追风的人",
+        "style": "月夜剪影",
+        "question": "跑得这么快，脚怎么还在打滑？",
+        "note": "把锁定调到 0，盯着鞋底下的路标看。恢复到 100 后，脚跟落地、前掌蹬离，鞋底的支点和路标一起后退。",
+        "alt": "红围巾的跑者掠过灯柱，远处是金色月亮和层叠的楼群。",
+        "parameter": "脚底锁定"
+      },
+      "en": {
+        "title": "Run the skyline",
+        "style": "Silhouette",
+        "question": "Why do fast feet still slide?",
+        "note": "Set the lock to zero and watch a road marker under the shoe. At 100, the heel lands and the toe pushes off in the same moving frame as the pavement.",
+        "alt": "A runner in a red scarf passes lampposts against a gold moon and a layered skyline.",
+        "parameter": "Foot lock"
+      }
+    },
+    {
+      "id": "paper",
+      "group": "light",
+      "duration": 6,
+      "poster": 4.85,
+      "source": "scenes/paper.js",
+      "preview": "assets/paper.webp",
+      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/#paper",
+      "control": {
+        "min": 2.4,
+        "max": 4.8,
+        "step": 0.1,
+        "value": 3.6,
+        "unit": "s"
+      },
+      "palette": [
+        "#ffbd52",
+        "#123c50",
+        "#e05a3d",
+        "#f6ead2"
+      ],
+      "zh": {
+        "title": "书页上的小镇",
+        "style": "立体纸剧场",
+        "question": "纸屋立起来了，哪一间才是家？",
+        "note": "让山、树、屋顶分别沿纸折线立起。所有窗子都暗着，最后只亮起红屋顶下的几格。调早亮灯，看看眼睛还会不会先去看整座小镇。",
+        "alt": "打开的书页上立起雪山、松林和一排纸房子，红屋顶的房子透出暖光。",
+        "parameter": "亮灯时刻"
+      },
+      "en": {
+        "title": "A town between pages",
+        "style": "Pop-up book",
+        "question": "What makes one of these houses home?",
+        "note": "Fold the hills, trees and roofs up in sequence. Only the windows under the red roof light up. Try an earlier cue and notice where you look first.",
+        "alt": "Snowy mountains and houses stand up on a book. A red-roofed cottage glows.",
+        "parameter": "Light cue"
+      }
+    },
+    {
+      "id": "ink",
+      "group": "light",
+      "duration": 6,
+      "poster": 3.64,
+      "source": "scenes/ink.js",
+      "preview": "assets/ink.webp",
+      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/#ink",
+      "control": {
+        "min": 2.4,
+        "max": 4.8,
+        "step": 0.1,
+        "value": 3.6,
+        "unit": "s"
+      },
+      "palette": [
+        "#ef502c",
+        "#1d2426",
+        "#faedcf",
+        "#f9bc53"
+      ],
+      "zh": {
+        "title": "猫替你开了灯",
+        "style": "双色油墨",
+        "question": "怎么让一个小动作带出笑点？",
+        "note": "猫先瞄准拉绳，再伸爪。绳子被拉到底的那一刻，灯亮，瞳孔缩小。调动亮灯时刻，整套动作会跟着提前或延后。",
+        "alt": "黑猫趴在桌边，伸前爪拉开台灯。灯亮后它眯起眼睛。",
+        "parameter": "亮灯时刻"
+      },
+      "en": {
+        "title": "The night shift",
+        "style": "Two-tone ink",
+        "question": "How do you land a small visual joke?",
+        "note": "The cat eyes the cord before reaching. At the bottom of the pull the lamp turns on and the pupils narrow. The cue moves the whole performance.",
+        "alt": "A black cat reaches for a pull cord and squints as a desk lamp comes on.",
+        "parameter": "Light cue"
+      }
+    },
+    {
+      "id": "seasons",
+      "group": "cut",
+      "duration": 6,
+      "poster": 2.94,
+      "source": "scenes/seasons.js",
+      "preview": "assets/seasons.webp",
+      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/#seasons",
+      "control": {
+        "min": 0.5,
+        "max": 3.6,
+        "step": 0.1,
+        "value": 1.3,
+        "unit": "s"
+      },
+      "palette": [
+        "#e4482b",
+        "#214c4a",
+        "#9cb9a5",
+        "#f6c77e"
+      ],
+      "zh": {
+        "title": "夏天骑走了",
+        "style": "前景遮挡",
+        "question": "怎么让观众自己发现少了一辆车？",
+        "note": "红车始终停在同一根栏杆旁。树干只带走季节和蓝车。把树经过的时间拉长，看看你先发现了哪一个变化。",
+        "alt": "夏天，两辆自行车停在湖边。树干掠过，已是秋天，只剩一辆红车。",
+        "parameter": "树干过画"
+      },
+      "en": {
+        "title": "The summer we rode",
+        "style": "Foreground wipe",
+        "question": "When do you notice the missing bicycle?",
+        "note": "Keep the red bike beside the same post. Behind the trunk, summer turns to fall and the blue bike vanishes. Slow down the wipe to see which change reads first.",
+        "alt": "Two bicycles by a lake in summer. A trunk sweeps past. One red bike remains in autumn.",
+        "parameter": "Wipe duration"
+      }
+    },
+    {
+      "id": "beacon",
+      "group": "motion",
+      "duration": 7,
+      "poster": 5.62,
+      "source": "scenes/beacon.js",
+      "preview": "assets/beacon.webp",
+      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/#beacon",
+      "control": {
+        "min": 0,
+        "max": 220,
+        "step": 5,
+        "value": 115,
+        "unit": "px"
+      },
+      "palette": [
+        "#ffbb6b",
+        "#071927",
+        "#75ced2",
+        "#f9f1ca"
+      ],
+      "zh": {
+        "title": "六十个刻度",
+        "style": "粒子形变",
+        "question": "怎样把一段时间变成远处的灯？",
+        "note": "表盘每个刻度带着一簇光点。先让最上方的一簇点亮灯室，再把其余光点落成塔身。把散开距离设成零，看看形状是怎样对应的。",
+        "alt": "海面上悬着一只粒子钟。刻度散开，在礁石上重新组成发光的灯塔，照向小船。",
+        "parameter": "散开距离"
+      },
+      "en": {
+        "title": "Sixty lights",
+        "style": "Particle morph",
+        "question": "How do you turn time into a light?",
+        "note": "One cluster per tick. The top cluster goes to the lantern, the others build the tower. Set the spread to zero to inspect the path of each point.",
+        "alt": "A clock of sparks over the sea breaks apart into a lighthouse that sweeps its beam toward a boat.",
+        "parameter": "Particle spread"
+      }
+    },
+    {
+      "id": "chalk",
+      "group": "light",
+      "duration": 6,
+      "poster": 4.64,
+      "source": "scenes/chalk.js",
+      "preview": "assets/chalk.webp",
+      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/#chalk",
+      "control": {
+        "min": 2.4,
+        "max": 4.8,
+        "step": 0.1,
+        "value": 3.6,
+        "unit": "s"
+      },
+      "palette": [
+        "#ffd066",
+        "#143c39",
+        "#fff5da",
+        "#ed785b"
+      ],
+      "zh": {
+        "title": "一根线走回家",
+        "style": "黑板粉笔",
+        "question": "一条路怎么接到一盏灯？",
+        "note": "沿着白线走。它绕过山，爬上屋顶，最后垂成灯绳。提早通电，灯会在笔尖抵达之前亮起来。",
+        "alt": "墨绿黑板上，粉笔画出山径、小屋和吊灯。吊灯亮起，一只小猫仰头。",
+        "parameter": "亮灯时刻"
+      },
+      "en": {
+        "title": "Follow the thread",
+        "style": "Chalk line",
+        "question": "How can a path become a light?",
+        "note": "Trace the line over the hill, around the roof and down to the bulb. Move the cue earlier and the light beats the chalk to its destination.",
+        "alt": "A chalk path becomes a cottage and a pendant lamp. A cat looks up as it lights.",
+        "parameter": "Light cue"
+      }
+    },
+    {
+      "id": "notebook",
+      "group": "cut",
+      "duration": 7,
+      "poster": 3.72,
+      "source": "scenes/notebook.js",
+      "preview": "assets/notebook.webp",
+      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/#notebook",
+      "control": {
+        "min": 1,
+        "max": 9,
+        "step": 1,
+        "value": 3,
+        "unit": ""
+      },
+      "palette": [
+        "#df402b",
+        "#173646",
+        "#f7e9c9",
+        "#e7b147"
+      ],
+      "zh": {
+        "title": "明天的明天",
+        "style": "纸上叙事",
+        "question": "只改一个数字，能让一句话变味吗？",
+        "note": "两页上的愿望来自同一个字符串。露出旧日期时，先让两个空方框同框。最后让笔尖改掉“明天”。把间隔改成一年，再读一次。",
+        "alt": "铅笔在两个不同年份的清单上看见同一句“明天，学骑车”，划掉最新一行的“明天”。",
+        "parameter": "相隔年数"
+      },
+      "en": {
+        "title": "Tomorrow, again",
+        "style": "Paper & type",
+        "question": "Can a date change the meaning of a line?",
+        "note": "Draw the exact same promise twice. Show both empty checkboxes together before the pencil crosses out “tomorrow”. Change the gap to one year and read again.",
+        "alt": "A pencil sees “Tomorrow, learn to ride” in two different years. It strikes out the second “Tomorrow”.",
+        "parameter": "Years apart"
+      }
+    },
+    {
+      "id": "message",
+      "group": "light",
+      "duration": 6,
+      "poster": 5.27,
+      "source": "scenes/message.js",
+      "preview": "assets/message.webp",
+      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/#message",
+      "control": {
+        "min": 2.4,
+        "max": 4.8,
+        "step": 0.1,
+        "value": 3.6,
+        "unit": "s"
+      },
+      "palette": [
+        "#ffb853",
+        "#101c3e",
+        "#7da6be",
+        "#edf4f4"
+      ],
+      "zh": {
+        "title": "最后一条消息",
+        "style": "界面叙事",
+        "question": "一条消息，怎样在屏幕外得到回答？",
+        "note": "发出去的只有一句“快到了”。把视线从气泡交给窗户，给观众留出等回复的时间。缩短这个空当，再比较两次观看的感受。",
+        "alt": "海边深夜的对话框里发出“快到了”，远处一扇窗户亮起，光映在海面。",
+        "parameter": "亮灯时刻"
+      },
+      "en": {
+        "title": "One last message",
+        "style": "UI storytelling",
+        "question": "Can a window answer a message?",
+        "note": "Send “Almost home.” Hold the reply for a moment, then let a window answer. Try a shorter delay and compare the feeling.",
+        "alt": "A message reads “Almost home.” A window lights up across the water.",
+        "parameter": "Light cue"
+      }
+    },
+    {
+      "id": "ridges",
+      "group": "cut",
+      "duration": 6,
+      "poster": 5.4,
+      "source": "scenes/ridges.js",
+      "preview": "assets/ridges.webp",
+      "url": "https://zhanghuadong199-pixel.github.io/code-video-recipes/#ridges",
+      "control": {
+        "min": 0,
+        "max": 150,
+        "step": 5,
+        "value": 100,
+        "unit": "%"
+      },
+      "palette": [
+        "#f35332",
+        "#112e3d",
+        "#307b80",
+        "#f6e7bb"
+      ],
+      "zh": {
+        "title": "从横线到山海",
+        "style": "套色版画",
+        "question": "一张空纸怎么长出远近？",
+        "note": "纸上的三根横线各自抬成山脊，红色句号升成太阳。把视差调到零，再看前景的松树和远处的山是不是黏在一起。",
+        "alt": "稿纸横线变成一层层青绿的山，红日升起，几只鸟掠过湖面。",
+        "parameter": "视差强度"
+      },
+      "en": {
+        "title": "A page of mountains",
+        "style": "Block print",
+        "question": "How can a blank page acquire depth?",
+        "note": "Three ruled lines rise into ridges. A red full stop becomes the sun. Set parallax to zero and compare the pines with the distant peaks.",
+        "alt": "Lines on a page rise into teal ridges. A red sun and birds appear over the lake.",
+        "parameter": "Parallax"
+      }
+    }
+  ]
+}
