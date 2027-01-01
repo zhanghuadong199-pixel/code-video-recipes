@@ -321,12 +321,7 @@ input[type='range']::-moz-range-thumb {
   background: #181b1a;
   pointer-events: none;
 }
-.tick.a {
-  left: 15.742%;
-}
-.tick.b {
-  left: 68.056%;
-}
+
 .buttons {
   gap: 8px;
   min-height: 44px;
@@ -439,7 +434,7 @@ footer,
 }
 .playlist {
   display: grid;
-  grid-template-rows: repeat(3, 1fr);
+  grid-template-rows: repeat(5, minmax(0, 1fr));
   flex: 1;
 }
 .chapter {
@@ -450,12 +445,12 @@ footer,
   border-bottom: 1px solid var(--line);
   position: relative;
   min-width: 0;
-  padding: 16px 0;
+  padding: 9px 0;
 }
 .shot {
   display: block;
   position: relative;
-  width: 40%;
+  width: 37%;
   flex-shrink: 0;
   aspect-ratio: 16/9;
 }
@@ -490,7 +485,7 @@ footer,
   flex-direction: column;
   min-width: 0;
   align-items: flex-start;
-  gap: 6px;
+  gap: 3px;
 }
 .id {
   display: flex;
@@ -507,7 +502,7 @@ footer,
   display: block;
 }
 .details strong {
-  font-size: clamp(16px, 1.25vw, 20px);
+  font-size: clamp(15px, 1.15vw, 19px);
   line-height: 1.32;
   letter-spacing: -0.02em;
   font-weight: 650;
@@ -592,8 +587,8 @@ footer,
 }
 #stills {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 30px 22px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 29px 20px;
 }
 .moment {
   display: block;
@@ -1004,5 +999,125 @@ footer a {
 @media (prefers-reduced-motion: reduce) {
   * {
     transition: none !important;
+  }
+}
+
+/* Keep the movie and the five chapter controls in the same field of view. */
+.playlist {
+  position: relative;
+}
+.shot time {
+  font-size: 11px;
+}
+@media (min-width: 891px) {
+  .list-head {
+    padding-bottom: 10px;
+  }
+  .chapter {
+    gap: 13px;
+  }
+  .details .id {
+    font-size: 11px;
+    line-height: 1.35;
+  }
+  .details small {
+    font-size: 12px;
+  }
+  .rail-links {
+    padding-top: 3px;
+  }
+}
+@media (min-width: 891px) and (max-width: 1190px) {
+  .chapter {
+    padding: 4px 0;
+    gap: 10px;
+  }
+  .details {
+    gap: 2px;
+  }
+  .chapter .id {
+    display: none;
+  }
+  .chapter .shot {
+    width: 36%;
+  }
+  .details strong {
+    font-size: 15px;
+  }
+  .details small {
+    font-size: 11.5px;
+  }
+  .rail-links button {
+    font-size: 13px;
+  }
+  .moment b {
+    font-size: 16px;
+  }
+  .moment p {
+    font-size: 13px;
+  }
+}
+@media (max-width: 890px) {
+  .playlist {
+    grid-template-rows: none;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 11px;
+  }
+  .chapter {
+    border: 0;
+    padding: 5px 3px 8px;
+  }
+  .details strong {
+    font-size: 14px;
+  }
+  .details small {
+    font-size: 12px;
+  }
+  .rail-links {
+    padding-top: 0;
+  }
+}
+@media (max-width: 710px) {
+  .playlist {
+    grid-template-columns: repeat(5, minmax(130px, 35%));
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    overscroll-behavior-x: contain;
+    gap: 7px;
+    scrollbar-width: thin;
+    scrollbar-color: #59635c transparent;
+  }
+  .chapter {
+    scroll-snap-align: start;
+  }
+  .details {
+    margin-top: 9px;
+  }
+  .details strong {
+    font-size: 14px;
+  }
+  .details small {
+    font-size: 12px;
+  }
+  #stills {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 14px;
+  }
+  .moment b {
+    font-size: 15px;
+  }
+  .moment p {
+    font-size: 13px;
+  }
+  .moment time {
+    font-size: 11px;
+    left: 7px;
+    top: 7px;
+    padding: 2px 5px;
+  }
+}
+@media (max-width: 360px) {
+  #stills {
+    grid-template-columns: 1fr;
   }
 }

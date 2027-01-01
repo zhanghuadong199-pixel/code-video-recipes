@@ -8,17 +8,17 @@
     <title>代码视频作品展 · Motion Recipes</title>
     <meta
       name="description"
-      content="《高考祛魅》《人生最重要的事是什么》原片选段。两部代码短片、三个连续段落，1080p 60 fps 在线播放。Two animated films made with code."
+      content="《想象中的自己》《经验的半径》《高考祛魅》《人生最重要的事是什么》四部代码短片的五个原片选段。Watch four films made with code at their original frame rates."
     />
     <meta property="og:title" content="Motion Recipes · 代码视频作品展" />
     <meta property="og:type" content="website" />
     <meta
       property="og:description"
-      content="剪不断的红线，不断后退的终点线。75.7 秒看两部代码短片。Watch the films at 60 fps."
+      content="一道跑在前面的影子，一座会醒来的山。四部代码短片，五段原速画面。Four films, five excerpts."
     />
     <meta
       property="og:image"
-      content="https://zhanghuadong199-pixel.github.io/code-video-recipes/films/screening.jpg"
+      content="https://zhanghuadong199-pixel.github.io/code-video-recipes/films/moonlight.jpg"
     />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
@@ -80,7 +80,8 @@
       <div class="headline">
         <h1 data-en="Films made with code">代码视频作品展</h1>
         <span class="edition"
-          ><i></i><b>60 FPS</b><span data-en="Original film excerpts">成片原速选段</span></span
+          ><i></i><b id="fps">60 FPS</b
+          ><span data-en="Original film excerpts">成片原速选段</span></span
         >
       </div>
       <div class="theater">
@@ -90,16 +91,15 @@
               id="movie"
               muted
               playsinline
-              loop
               preload="metadata"
-              poster="films/open.webp"
+              poster="films/shadow-large.webp"
               controls
-              aria-label="《高考祛魅》和《人生最重要的事是什么》连续选段"
+              aria-label="四部作品的五段原片"
             >
               <track
                 id="captions"
                 kind="subtitles"
-                src="films/english.vtt"
+                src="films/shadow.vtt"
                 srclang="en"
                 label="English"
               />
@@ -115,12 +115,15 @@
                 id="seek"
                 type="range"
                 min="0"
-                max="4541"
+                max="6691"
                 step="1"
                 value="0"
                 aria-label="播放位置"
               />
-              <span class="tick a"></span><span class="tick b"></span>
+              <span aria-hidden="true" class="tick" style="left: 18.8285%"></span>
+              <span aria-hidden="true" class="tick" style="left: 32.1279%"></span>
+              <span aria-hidden="true" class="tick" style="left: 42.8123%"></span>
+              <span aria-hidden="true" class="tick" style="left: 78.3174%"></span>
             </div>
             <div class="buttons">
               <button id="toggle" type="button">
@@ -129,7 +132,7 @@
               <button id="next-clip" type="button">
                 <svg><use href="#next" /></svg>
               </button>
-              <span class="clock"><b id="elapsed">00:00</b> <span>/ 01:16</span></span>
+              <span class="clock"><b id="elapsed">00:00</b> <span>/ 01:52</span></span>
               <button id="sound" type="button">
                 <svg><use href="#mute" /></svg><span>打开原声</span>
               </button>
@@ -149,17 +152,18 @@
               >视频暂时无法载入，可以直接打开 MP4。</span
             >
             <a
-              href="https://github.com/zhanghuadong199-pixel/code-video-recipes/releases/download/v1.1.0/showreel-1080p60.mp4"
+              id="recovery"
+              href="https://github.com/zhanghuadong199-pixel/code-video-recipes/releases/download/v1.2.0/shadow-1080p60.mp4"
               data-en="Open the reel"
               >打开选段</a
             >
           </div>
-          <noscript><a href="films/showreel-1080p60.mp4">直接播放原片 · Play the reel</a></noscript>
+          <noscript><a href="films/shadow-1080p60.mp4">直接播放原片 · Play the reel</a></noscript>
         </section>
         <aside aria-labelledby="program">
           <div class="list-head">
             <h2 id="program" data-en="Chapters">选段目录</h2>
-            <span>01 – 03</span>
+            <span>01 – 05</span>
           </div>
           <div class="playlist" id="playlist"></div>
           <div class="rail-links">
@@ -174,11 +178,11 @@
       </div>
       <section class="notes" aria-labelledby="current">
         <div>
-          <div class="eyebrow" id="source">高考祛魅 · 油墨小人 v2</div>
-          <h2 id="current">一根剪不断的红线</h2>
+          <div class="eyebrow" id="source">想象中的自己</div>
+          <h2 id="current">追上自己的影子</h2>
         </div>
         <p id="caption"></p>
-        <a class="original" id="original" href="films/showreel-1080p60.mp4"
+        <a class="original" id="original" href="films/shadow-1080p60.mp4"
           ><svg><use href="#down" /></svg><span></span
         ></a>
       </section>
@@ -210,7 +214,7 @@
         >原片选段、声音与剧照仅供观赏。MIT 许可适用于代码与独立练习。</span
       >
       <a
-        href="https://github.com/zhanghuadong199-pixel/code-video-recipes/releases/tag/v1.1.0"
+        href="https://github.com/zhanghuadong199-pixel/code-video-recipes/releases/tag/v1.2.0"
         target="_blank"
         rel="noopener"
         ><span data-en="Full-resolution clips">查看原尺寸选段</span><svg><use href="#arrow" /></svg
